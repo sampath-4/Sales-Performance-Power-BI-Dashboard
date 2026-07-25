@@ -1,12 +1,12 @@
-# ?? Sales Performance Analysis — Power BI
+# Sales Performance Analysis â€” Power BI
 
 
-## ?? Overview
-End-to-end Power BI dashboard analyzing **$2.3M+ in sales** across 4 years (2015–2018) using the Sample Superstore dataset. Built with Star Schema modeling, Power Query transformations, and 10+ DAX measures.
+## Overview
+End-to-end Power BI dashboard analyzing **$2.3M+ in sales** across 4 years (2015â€“2018) using the Sample Superstore dataset. Built with Star Schema modeling, Power Query transformations, and 10+ DAX measures.
 
 ---
 
-## ?? Dashboard Pages
+## Dashboard Pages
 | Page | Description |
 |---|---|
 | Executive Summary | KPI cards, monthly trend, sales by region |
@@ -16,21 +16,21 @@ End-to-end Power BI dashboard analyzing **$2.3M+ in sales** across 4 years (2015
 
 ---
 
-## ?? Key Insights
+## Key Insights
 - ?? **West region** leads with **$0.73M** in sales
 - ?? **Phones** is the top sub-category at **$330K**
 - ?? **Office Supplies** has highest repeat customer rate at **42%**
-- ?? **California** contributes **$0.46M** — 20% of total revenue
+- ?? **California** contributes **$0.46M** â€” 20% of total revenue
 - ?? **Central region** shows profit gap despite high order volume
 
 ---
 
-## ??? Tools Used
+## Tools Used
 `Power BI` `Power Query` `DAX` `Star Schema` `Excel`
 
 ---
 
-## ?? How to Run
+## How to Run
 1. Install [Power BI Desktop](https://powerbi.microsoft.com) (free)
 2. Clone this repo and open `Sales_Performance.pbix`
 3. Explore all 4 dashboard pages!
